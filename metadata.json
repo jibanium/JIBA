@@ -1,0 +1,6 @@
+{
+  "name": "P tracker",
+  "description": "Premium cybernetic phone number destination mapping tool featuring GSM node triangulation simulation, offline Leaflet maps, editable local Room database historical logging, and advanced AI carrier routing dossiers powered by Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
